@@ -1,0 +1,186 @@
+ProductID,ProductName,Category,UOM,StandardCost
+SKU0001,Servo Motor Assembly,Fasteners,Box,3555.95
+SKU0002,Stainless Steel Fastener Kit,Packaging Materials,Metre,7950.73
+SKU0003,Industrial Bearing 6204,Machined Parts,Metre,4565.67
+SKU0004,PVC Packaging Film,Fasteners,Litre,6833.02
+SKU0005,Copper Cable Harness,Mechanical Components,Box,2654.75
+SKU0006,Hydraulic Seal Set,Machined Parts,Set,2460.82
+SKU0007,Aluminium Mounting Bracket,Fasteners,Box,4932.27
+SKU0008,Pneumatic Valve Block,Chemicals & Polymers,Kilogram,740.95
+SKU0009,Control Panel Enclosure,Machined Parts,Metre,5861.61
+SKU0010,Food-Grade Polymer Granules,Machined Parts,Metre,2704.81
+SKU0011,Precision Gear Shaft,Fasteners,Box,2029.42
+SKU0012,Thermal Insulation Sheet,Packaging Materials,Box,6778.84
+SKU0013,Pressure Sensor Module,Chemicals & Polymers,Each,3336.37
+SKU0014,Conveyor Roller Assembly,Electrical Components,Litre,4935.39
+SKU0015,Industrial Adhesive Cartridge,Electrical Components,Box,6680.1
+SKU0016,Power Relay Module,Mechanical Components,Each,4584.92
+SKU0017,Welded Steel Frame,Chemicals & Polymers,Litre,231.18
+SKU0018,Brass Connector Set,Electrical Components,Box,4038.01
+SKU0019,Drive Belt Assembly,Mechanical Components,Each,914.88
+SKU0020,Protective Foam Insert,Machined Parts,Litre,219.67
+SKU0021,Servo Motor Assembly Rev 2,Packaging Materials,Box,5277.27
+SKU0022,Stainless Steel Fastener Kit Rev 2,Machined Parts,Box,4588.79
+SKU0023,Industrial Bearing 6204 Rev 2,Fasteners,Kilogram,7712.92
+SKU0024,PVC Packaging Film Rev 2,Mechanical Components,Litre,2705.67
+SKU0025,Copper Cable Harness Rev 2,Chemicals & Polymers,Kilogram,625.56
+SKU0026,Hydraulic Seal Set Rev 2,Packaging Materials,Each,2072.89
+SKU0027,Aluminium Mounting Bracket Rev 2,Electrical Components,Litre,6183.94
+SKU0028,Pneumatic Valve Block Rev 2,Electrical Components,Set,7802.7
+SKU0029,Control Panel Enclosure Rev 2,Machined Parts,Litre,1283.57
+SKU0030,Food-Grade Polymer Granules Rev 2,Machined Parts,Box,4587.01
+SKU0031,Precision Gear Shaft Rev 2,Electrical Components,Kilogram,3926.1
+SKU0032,Thermal Insulation Sheet Rev 2,Machined Parts,Metre,5562.83
+SKU0033,Pressure Sensor Module Rev 2,Packaging Materials,Each,3307.0
+SKU0034,Conveyor Roller Assembly Rev 2,Packaging Materials,Each,3701.28
+SKU0035,Industrial Adhesive Cartridge Rev 2,Packaging Materials,Each,1362.44
+SKU0036,Power Relay Module Rev 2,Electrical Components,Litre,2044.05
+SKU0037,Welded Steel Frame Rev 2,Machined Parts,Set,662.1
+SKU0038,Brass Connector Set Rev 2,Mechanical Components,Litre,4247.96
+SKU0039,Drive Belt Assembly Rev 2,Fasteners,Box,2022.09
+SKU0040,Protective Foam Insert Rev 2,Fasteners,Each,3873.52
+SKU0041,Servo Motor Assembly Rev 3,Electrical Components,Set,6777.95
+SKU0042,Stainless Steel Fastener Kit Rev 3,Packaging Materials,Set,2431.66
+SKU0043,Industrial Bearing 6204 Rev 3,Fasteners,Set,2094.51
+SKU0044,PVC Packaging Film Rev 3,Fasteners,Litre,4565.36
+SKU0045,Copper Cable Harness Rev 3,Mechanical Components,Box,5884.32
+SKU0046,Hydraulic Seal Set Rev 3,Electrical Components,Box,5726.7
+SKU0047,Aluminium Mounting Bracket Rev 3,Electrical Components,Litre,1172.17
+SKU0048,Pneumatic Valve Block Rev 3,Packaging Materials,Litre,5277.18
+SKU0049,Control Panel Enclosure Rev 3,Fasteners,Kilogram,4684.33
+SKU0050,Food-Grade Polymer Granules Rev 3,Mechanical Components,Litre,6824.06
+SKU0051,Precision Gear Shaft Rev 3,Fasteners,Litre,4251.54
+SKU0052,Thermal Insulation Sheet Rev 3,Machined Parts,Metre,4332.63
+SKU0053,Pressure Sensor Module Rev 3,Packaging Materials,Kilogram,2082.86
+SKU0054,Conveyor Roller Assembly Rev 3,Packaging Materials,Metre,2011.74
+SKU0055,Industrial Adhesive Cartridge Rev 3,Fasteners,Kilogram,6893.05
+SKU0056,Power Relay Module Rev 3,Mechanical Components,Each,1840.07
+SKU0057,Welded Steel Frame Rev 3,Chemicals & Polymers,Set,6353.91
+SKU0058,Brass Connector Set Rev 3,Machined Parts,Set,4438.35
+SKU0059,Drive Belt Assembly Rev 3,Chemicals & Polymers,Each,7999.79
+SKU0060,Protective Foam Insert Rev 3,Chemicals & Polymers,Each,5565.15
+SKU0061,Servo Motor Assembly Rev 4,Chemicals & Polymers,Set,6714.35
+SKU0062,Stainless Steel Fastener Kit Rev 4,Electrical Components,Each,3058.66
+SKU0063,Industrial Bearing 6204 Rev 4,Mechanical Components,Set,6573.52
+SKU0064,PVC Packaging Film Rev 4,Fasteners,Set,849.38
+SKU0065,Copper Cable Harness Rev 4,Packaging Materials,Metre,3108.46
+SKU0066,Hydraulic Seal Set Rev 4,Packaging Materials,Each,5919.94
+SKU0067,Aluminium Mounting Bracket Rev 4,Fasteners,Litre,6279.04
+SKU0068,Pneumatic Valve Block Rev 4,Chemicals & Polymers,Set,387.35
+SKU0069,Control Panel Enclosure Rev 4,Chemicals & Polymers,Litre,854.53
+SKU0070,Food-Grade Polymer Granules Rev 4,Machined Parts,Litre,31.38
+SKU0071,Precision Gear Shaft Rev 4,Chemicals & Polymers,Each,2096.88
+SKU0072,Thermal Insulation Sheet Rev 4,Machined Parts,Metre,988.76
+SKU0073,Pressure Sensor Module Rev 4,Fasteners,Metre,1759.57
+SKU0074,Conveyor Roller Assembly Rev 4,Packaging Materials,Box,7451.0
+SKU0075,Industrial Adhesive Cartridge Rev 4,Fasteners,Set,7352.79
+SKU0076,Power Relay Module Rev 4,Chemicals & Polymers,Set,5093.21
+SKU0077,Welded Steel Frame Rev 4,Machined Parts,Litre,3044.27
+SKU0078,Brass Connector Set Rev 4,Packaging Materials,Litre,1093.65
+SKU0079,Drive Belt Assembly Rev 4,Fasteners,Box,7783.01
+SKU0080,Protective Foam Insert Rev 4,Packaging Materials,Metre,1331.67
+SKU0081,Servo Motor Assembly Rev 5,Machined Parts,Set,4543.67
+SKU0082,Stainless Steel Fastener Kit Rev 5,Packaging Materials,Litre,7935.03
+SKU0083,Industrial Bearing 6204 Rev 5,Machined Parts,Box,3591.6
+SKU0084,PVC Packaging Film Rev 5,Packaging Materials,Each,7536.43
+SKU0085,Copper Cable Harness Rev 5,Fasteners,Litre,3411.49
+SKU0086,Hydraulic Seal Set Rev 5,Electrical Components,Box,6928.11
+SKU0087,Aluminium Mounting Bracket Rev 5,Electrical Components,Set,819.59
+SKU0088,Pneumatic Valve Block Rev 5,Electrical Components,Each,2836.45
+SKU0089,Control Panel Enclosure Rev 5,Fasteners,Set,4373.85
+SKU0090,Food-Grade Polymer Granules Rev 5,Packaging Materials,Litre,2297.91
+SKU0091,Precision Gear Shaft Rev 5,Chemicals & Polymers,Kilogram,6867.36
+SKU0092,Thermal Insulation Sheet Rev 5,Packaging Materials,Kilogram,3712.52
+SKU0093,Pressure Sensor Module Rev 5,Mechanical Components,Metre,856.47
+SKU0094,Conveyor Roller Assembly Rev 5,Machined Parts,Litre,1022.81
+SKU0095,Industrial Adhesive Cartridge Rev 5,Fasteners,Set,3122.04
+SKU0096,Power Relay Module Rev 5,Electrical Components,Box,3014.25
+SKU0097,Welded Steel Frame Rev 5,Packaging Materials,Metre,3280.02
+SKU0098,Brass Connector Set Rev 5,Fasteners,Box,6563.96
+SKU0099,Drive Belt Assembly Rev 5,Fasteners,Each,1155.83
+SKU0100,Protective Foam Insert Rev 5,Electrical Components,Box,5254.74
+SKU0101,Servo Motor Assembly Rev 6,Packaging Materials,Each,1607.53
+SKU0102,Stainless Steel Fastener Kit Rev 6,Fasteners,Box,736.1
+SKU0103,Industrial Bearing 6204 Rev 6,Chemicals & Polymers,Kilogram,6189.08
+SKU0104,PVC Packaging Film Rev 6,Electrical Components,Each,6660.99
+SKU0105,Copper Cable Harness Rev 6,Electrical Components,Kilogram,655.81
+SKU0106,Hydraulic Seal Set Rev 6,Fasteners,Metre,6381.69
+SKU0107,Aluminium Mounting Bracket Rev 6,Machined Parts,Each,721.03
+SKU0108,Pneumatic Valve Block Rev 6,Fasteners,Set,2050.65
+SKU0109,Control Panel Enclosure Rev 6,Fasteners,Box,5300.6
+SKU0110,Food-Grade Polymer Granules Rev 6,Mechanical Components,Each,5353.35
+SKU0111,Precision Gear Shaft Rev 6,Fasteners,Metre,5888.87
+SKU0112,Thermal Insulation Sheet Rev 6,Mechanical Components,Metre,7340.74
+SKU0113,Pressure Sensor Module Rev 6,Mechanical Components,Box,3492.23
+SKU0114,Conveyor Roller Assembly Rev 6,Mechanical Components,Box,717.42
+SKU0115,Industrial Adhesive Cartridge Rev 6,Chemicals & Polymers,Each,5043.54
+SKU0116,Power Relay Module Rev 6,Mechanical Components,Metre,7362.4
+SKU0117,Welded Steel Frame Rev 6,Machined Parts,Each,5828.49
+SKU0118,Brass Connector Set Rev 6,Fasteners,Each,4310.01
+SKU0119,Drive Belt Assembly Rev 6,Packaging Materials,Litre,170.28
+SKU0120,Protective Foam Insert Rev 6,Electrical Components,Metre,5202.67
+SKU0121,Servo Motor Assembly Rev 7,Electrical Components,Set,34.24
+SKU0122,Stainless Steel Fastener Kit Rev 7,Fasteners,Box,6654.96
+SKU0123,Industrial Bearing 6204 Rev 7,Electrical Components,Kilogram,171.33
+SKU0124,PVC Packaging Film Rev 7,Fasteners,Metre,2894.23
+SKU0125,Copper Cable Harness Rev 7,Fasteners,Kilogram,4050.03
+SKU0126,Hydraulic Seal Set Rev 7,Mechanical Components,Litre,2482.54
+SKU0127,Aluminium Mounting Bracket Rev 7,Machined Parts,Metre,4871.67
+SKU0128,Pneumatic Valve Block Rev 7,Electrical Components,Set,6677.14
+SKU0129,Control Panel Enclosure Rev 7,Fasteners,Box,342.32
+SKU0130,Food-Grade Polymer Granules Rev 7,Machined Parts,Box,7808.17
+SKU0131,Precision Gear Shaft Rev 7,Chemicals & Polymers,Each,5667.03
+SKU0132,Thermal Insulation Sheet Rev 7,Electrical Components,Metre,5125.08
+SKU0133,Pressure Sensor Module Rev 7,Machined Parts,Kilogram,7948.45
+SKU0134,Conveyor Roller Assembly Rev 7,Machined Parts,Metre,7667.54
+SKU0135,Industrial Adhesive Cartridge Rev 7,Fasteners,Box,3669.27
+SKU0136,Power Relay Module Rev 7,Packaging Materials,Litre,7917.81
+SKU0137,Welded Steel Frame Rev 7,Electrical Components,Kilogram,3561.15
+SKU0138,Brass Connector Set Rev 7,Mechanical Components,Set,4446.17
+SKU0139,Drive Belt Assembly Rev 7,Electrical Components,Set,7260.25
+SKU0140,Protective Foam Insert Rev 7,Mechanical Components,Metre,6842.33
+SKU0141,Servo Motor Assembly Rev 8,Packaging Materials,Box,4790.86
+SKU0142,Stainless Steel Fastener Kit Rev 8,Electrical Components,Box,452.27
+SKU0143,Industrial Bearing 6204 Rev 8,Mechanical Components,Kilogram,2405.88
+SKU0144,PVC Packaging Film Rev 8,Fasteners,Kilogram,753.23
+SKU0145,Copper Cable Harness Rev 8,Packaging Materials,Box,1893.99
+SKU0146,Hydraulic Seal Set Rev 8,Chemicals & Polymers,Litre,1129.08
+SKU0147,Aluminium Mounting Bracket Rev 8,Machined Parts,Set,3738.57
+SKU0148,Pneumatic Valve Block Rev 8,Fasteners,Each,3598.22
+SKU0149,Control Panel Enclosure Rev 8,Mechanical Components,Litre,2575.07
+SKU0150,Food-Grade Polymer Granules Rev 8,Machined Parts,Set,811.56
+SKU0151,Precision Gear Shaft Rev 8,Mechanical Components,Kilogram,5951.74
+SKU0152,Thermal Insulation Sheet Rev 8,Mechanical Components,Each,3933.8
+SKU0153,Pressure Sensor Module Rev 8,Electrical Components,Each,3400.66
+SKU0154,Conveyor Roller Assembly Rev 8,Electrical Components,Each,3793.22
+SKU0155,Industrial Adhesive Cartridge Rev 8,Mechanical Components,Each,5419.4
+SKU0156,Power Relay Module Rev 8,Packaging Materials,Litre,3522.02
+SKU0157,Welded Steel Frame Rev 8,Packaging Materials,Litre,6477.98
+SKU0158,Brass Connector Set Rev 8,Packaging Materials,Each,58.48
+SKU0159,Drive Belt Assembly Rev 8,Mechanical Components,Each,821.32
+SKU0160,Protective Foam Insert Rev 8,Mechanical Components,Box,4067.39
+SKU0161,Servo Motor Assembly Rev 9,Chemicals & Polymers,Kilogram,3154.06
+SKU0162,Stainless Steel Fastener Kit Rev 9,Machined Parts,Box,7163.77
+SKU0163,Industrial Bearing 6204 Rev 9,Machined Parts,Box,7657.75
+SKU0164,PVC Packaging Film Rev 9,Electrical Components,Kilogram,2028.95
+SKU0165,Copper Cable Harness Rev 9,Electrical Components,Set,6458.2
+SKU0166,Hydraulic Seal Set Rev 9,Chemicals & Polymers,Box,692.34
+SKU0167,Aluminium Mounting Bracket Rev 9,Electrical Components,Box,2897.24
+SKU0168,Pneumatic Valve Block Rev 9,Fasteners,Metre,4315.6
+SKU0169,Control Panel Enclosure Rev 9,Electrical Components,Metre,297.27
+SKU0170,Food-Grade Polymer Granules Rev 9,Electrical Components,Set,179.37
+SKU0171,Precision Gear Shaft Rev 9,Chemicals & Polymers,Kilogram,6464.56
+SKU0172,Thermal Insulation Sheet Rev 9,Fasteners,Each,6201.05
+SKU0173,Pressure Sensor Module Rev 9,Electrical Components,Kilogram,3923.74
+SKU0174,Conveyor Roller Assembly Rev 9,Chemicals & Polymers,Litre,5160.87
+SKU0175,Industrial Adhesive Cartridge Rev 9,Mechanical Components,Kilogram,4537.49
+SKU0176,Power Relay Module Rev 9,Machined Parts,Litre,2932.95
+SKU0177,Welded Steel Frame Rev 9,Fasteners,Metre,4115.86
+SKU0178,Brass Connector Set Rev 9,Fasteners,Each,1865.26
+SKU0179,Drive Belt Assembly Rev 9,Packaging Materials,Kilogram,5019.12
+SKU0180,Protective Foam Insert Rev 9,Machined Parts,Box,6721.26
+SKU0074,Servo Motor Assembly Rev 10,Electrical Components,Set,7451.0
+SKU0001,Stainless Steel Fastener Kit Rev 10,Chemicals & Polymers,Set,3555.95
+SKU0117,Industrial Bearing 6204 Rev 10,Fasteners,Litre,5828.49
+SKU0037,PVC Packaging Film Rev 10,Fasteners,Set,662.1
+SKU0017,Copper Cable Harness Rev 10,Fasteners,Box,231.18

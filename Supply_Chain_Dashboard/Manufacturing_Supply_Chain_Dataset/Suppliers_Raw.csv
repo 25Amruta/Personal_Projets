@@ -1,0 +1,69 @@
+SupplierID,SupplierName,Country,Tier
+SUP001,Sahyadri Industrial Components,India,Approved
+SUP002,Apex Motion Systems,India,Approved
+SUP003,Western Gears & Bearings,United States,Approved
+SUP004,BluePeak Packaging Solutions,Germany,Strategic
+SUP005,Deccan Electrical Works,United States,Strategic
+SUP006,Meridian Polymer Industries,India,Approved
+SUP007,Vertex Precision Metals,Germany,Approved
+SUP008,Pioneer Fasteners India,Vietnam,Preferred
+SUP009,Summit Process Chemicals,China,Strategic
+SUP010,Trident Automation Supplies,India,Approved
+SUP011,Orion Industrial Tools,India,Approved
+SUP012,Crestline Engineering Materials,Vietnam,Approved
+SUP013,Evergreen Packaging Co.,India,Strategic
+SUP014,Nexa Drives & Motors,India,Probation
+SUP015,Pragati Machine Parts,India,Preferred
+SUP016,Atlas Industrial Trading,India,Preferred
+SUP017,Sterling Alloy Works,Japan,Preferred
+SUP018,PrimeSeal Components,India,Approved
+SUP019,Indus Fluid Systems,United States,Approved
+SUP020,NorthStar Mechanical Supply,India,Preferred
+SUP021,Sahyadri Industrial Components 2,Japan,Approved
+SUP022,Apex Motion Systems 2,India,Preferred
+SUP023,Western Gears & Bearings 2,China,Strategic
+SUP024,BluePeak Packaging Solutions 2,India,Preferred
+SUP025,Deccan Electrical Works 2,India,Preferred
+SUP026,Meridian Polymer Industries 2,India,Approved
+SUP027,Vertex Precision Metals 2,India,Preferred
+SUP028,Pioneer Fasteners India 2,Vietnam,Strategic
+SUP029,Summit Process Chemicals 2,Vietnam,Approved
+SUP030,Trident Automation Supplies 2,India,Preferred
+SUP031,Orion Industrial Tools 2,China,Strategic
+SUP032,Crestline Engineering Materials 2,India,Preferred
+SUP033,Evergreen Packaging Co. 2,Germany,Approved
+SUP034,Nexa Drives & Motors 2,China,Preferred
+SUP035,Pragati Machine Parts 2,Japan,Strategic
+SUP036,Atlas Industrial Trading 2,India,Preferred
+SUP037,Sterling Alloy Works 2,India,Approved
+SUP038,PrimeSeal Components 2,Germany,Approved
+SUP039,Indus Fluid Systems 2,India,Strategic
+SUP040,NorthStar Mechanical Supply 2,Germany,Preferred
+SUP041,Sahyadri Industrial Components 3,India,Probation
+SUP042,Apex Motion Systems 3,India,Probation
+SUP043,Western Gears & Bearings 3,Germany,Approved
+SUP044,BluePeak Packaging Solutions 3,Malaysia,Preferred
+SUP045,Deccan Electrical Works 3,United States,Approved
+SUP046,Meridian Polymer Industries 3,India,Preferred
+SUP047,Vertex Precision Metals 3,Vietnam,Preferred
+SUP048,Pioneer Fasteners India 3,India,Strategic
+SUP049,Summit Process Chemicals 3,United States,Preferred
+SUP050,Trident Automation Supplies 3,China,Preferred
+SUP051,Orion Industrial Tools 3,Japan,Approved
+SUP052,Crestline Engineering Materials 3,India,Approved
+SUP053,Evergreen Packaging Co. 3,Japan,Preferred
+SUP054,Nexa Drives & Motors 3,India,Preferred
+SUP055,Pragati Machine Parts 3,India,Approved
+SUP056,Atlas Industrial Trading 3,India,Approved
+SUP057,Sterling Alloy Works 3,India,Preferred
+SUP058,PrimeSeal Components 3,Japan,Approved
+SUP059,Indus Fluid Systems 3,Malaysia,Strategic
+SUP060,NorthStar Mechanical Supply 3,United States,Preferred
+SUP061,Sahyadri Industrial Components 4,India,Approved
+SUP062,Apex Motion Systems 4,Germany,Preferred
+SUP063,Western Gears & Bearings 4,Germany,Preferred
+SUP064,BluePeak Packaging Solutions 4,India,Strategic
+SUP065,Deccan Electrical Works 4,China,Preferred
+SUP010,Meridian Polymer Industries 4,India,Preferred
+SUP047,Vertex Precision Metals 4,China,Approved
+SUP027,Pioneer Fasteners India 4,Malaysia,Approved

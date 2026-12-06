@@ -1,0 +1,68 @@
+MANUFACTURING & SUPPLY CHAIN ANALYTICS — INTEGRATED POWER BI PROJECT
+
+BUSINESS SCENARIO
+Scenario: Improve procurement visibility, supplier reliability, purchase-price control and inventory availability.
+
+DATASET INVENTORY
+Note: Names, products, suppliers, facilities, courses and locations are realistic-style fictional examples; no real personal records are used.
+PurchaseOrders_Raw.csv; PurchaseOrderLines_Raw.csv; Suppliers_Raw.csv; Products_Raw.csv
+
+PROJECT RULE
+This is ONE continuous project with five progressive levels. Students extend the same cleaned data and model at each level; do not create five separate reports.
+
+Level 1 — Explore procurement
+Difficulty: Beginner
+1. Profile tables and define purchase-order header vs line grain.
+2. Calculate spend, PO count, average PO value and spend by supplier, category, plant and month.
+3. Explore order statuses and monthly trends.
+
+Level 2 — Clean and evaluate suppliers
+Difficulty: Intermediate
+1. Clean keys, dates, statuses, whitespace and numeric types.
+2. Find duplicate headers/lines and orphan line items; document decisions and preserve exceptions.
+3. Calculate ordered vs received quantity, open commitment value, lead time and late-receipt rate.
+
+Level 3 — Normalize procurement data
+Difficulty: Intermediate–Advanced | NORMALIZATION REQUIRED
+1. Normalize PO headers, PO lines, suppliers, products, plants, buyers and receipt events where justified.
+2. Document 1NF/2NF/3NF, dependencies, PK/FK and update anomalies.
+3. Draw ERD and explain different header/line grains; create source-to-target mapping.
+
+Level 4 — Model spend and inventory
+Difficulty: Advanced
+1. Build a purchase-line fact and separate inventory/receipt facts if suitable data exists.
+2. Create Supplier, Product, Plant, Buyer and Date dimensions as appropriate.
+3. Compare prices for the same SKU across suppliers and identify spend concentration.
+4. Validate header totals are not duplicated by line-level joins.
+
+Level 5 — Procurement strategy
+Difficulty: Expert
+1. Find suppliers with high spend and poor delivery reliability.
+2. Analyze ordered-vs-received gaps and category concentration.
+3. Create a supplier scorecard and present 8 insights plus 5 recommendations.
+
+DAX REQUIREMENTS
+Minimum 15 measures: Purchase Spend, PO Count, Average PO Value, Open Commitment Value, Quantity Ordered, Quantity Received, Fill Rate, Average Lead Time, Late Receipt Rate, Price Variance, YTD Spend, Top-N Spend Share.
+
+FINAL SUBMISSION REQUIREMENTS
+- PBIX with clear navigation and relevant slicers.
+- Data-quality log: issue, affected rows, treatment, rationale and impact.
+- Normalized source ERD with PK/FK, cardinality, dependencies and 1NF/2NF/3NF discussion.
+- Final dimensional model diagram with the grain of every fact.
+- Source-to-target mapping and Power Query transformation evidence.
+- DAX measure dictionary and validation checks.
+- 3–4 pages: Executive Overview, Trend Analysis, Detail Analysis, Data Quality/Model Notes.
+- 8 evidence-based insights and 5 actionable recommendations.
+- README with assumptions and limitations.
+
+ASSESSMENT RUBRIC — 100 MARKS
+- Data profiling and cleaning: 20
+- Normalization, keys, dependencies and ERD: 15
+- Dimensional model, grain and relationships: 20
+- DAX correctness and reconciliation: 20
+- Dashboard design and usability: 10
+- Business insights and recommendations: 10
+- Documentation: 5
+
+DATA NOTE
+All data is synthetic and for education only.
